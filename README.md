@@ -1,6 +1,6 @@
 # Atti Dinesh Kumar · Portfolio
 
-Personal portfolio built with **Flutter Web**. Live at **[dineshkumaratti.github.io](https://dineshkumaratti.github.io)**.
+Personal portfolio built with **Flutter Web**. Live at **[dineshkumaratti.github.io/dinesh_portfolio_flutter](https://dineshkumaratti.github.io/dinesh_portfolio_flutter/)**.
 
 Associate Lead Research Engineer. Flutter engineer with 6+ years building IoT, smart camera and connected-home apps for Android and iOS.
 
@@ -22,9 +22,7 @@ To update the content, edit `lib/data/profile.dart` only.
 ```bash
 flutter pub get
 flutter run -d chrome
-flutter build web --release --pwa-strategy=none
 ```
 
-Deploy by copying `build/web/` into the `dineshkumaratti.github.io` repository, then copying
-`web/flutter_service_worker.js` over the empty one Flutter generates, and pushing. That file
-clears the cache left by the old site's service worker for returning visitors.
+Every push to `main` builds and deploys the site to GitHub Pages through
+`.github/workflows/deploy.yml`.
