@@ -17,8 +17,9 @@ class Profile {
 
   static const github = 'https://github.com/dineshkumaratti';
   static const linkedin = 'https://linkedin.com/in/dinesh-kumar-atti';
+  static const medium = 'https://medium.com/@dineshkumar.atti1';
   static const resume =
-      'https://drive.google.com/file/d/1zdNLaLS4FvyMJSw9_Hxl72qQZcWiNU4z/view?usp=sharing';
+      'https://drive.google.com/file/d/1dcECNToRuWyslXfOpBmxLXg_io_YDIh-/view?usp=sharing';
 
   static const photo = 'assets/photos/profile.png';
 }
