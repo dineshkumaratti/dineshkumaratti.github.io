@@ -121,7 +121,7 @@ class SocialRow extends StatelessWidget {
     final links = [
       (FontAwesomeIcons.github, 'GitHub', Profile.github),
       (FontAwesomeIcons.linkedin, 'LinkedIn', Profile.linkedin),
-      (FontAwesomeIcons.envelope, 'Email', 'mailto:${Profile.email}'),
+      (FontAwesomeIcons.medium, 'Medium', Profile.medium),
     ];
     return Row(
       mainAxisSize: MainAxisSize.min,
