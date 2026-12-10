@@ -3,14 +3,13 @@
 class Profile {
   static const name = 'Atti Dinesh Kumar';
   static const role = 'Associate Lead Research Engineer';
-  static const company = 'a consumer electrical company';
   static const tagline =
       'Flutter engineer building IoT, smart camera and connected-home apps for Android and iOS.';
   static const summary =
       'I have 6+ years of experience shipping production Flutter apps, from native SDK '
-      'integration to CI/CD and store release. Today I build the Smart Camera Wi-Fi and IP '
-      'camera apps and smart appliance experiences at brand. I work with an AI-driven '
-      'development workflow every day, using coding agents and LLMs to ship faster '
+      'integration to CI/CD and store release. Today I lead Wi-Fi and IP camera apps and '
+      'smart appliance experiences at a consumer electrical and IoT company. I work with an '
+      'AI-driven development workflow every day, using coding agents and LLMs to ship faster '
       'without lowering quality.';
   static const location = 'Bengaluru, India';
   static const email = 'atti.dineshkumar9@gmail.com';
@@ -55,22 +54,22 @@ class Job {
 const jobs = [
   Job(
     role: 'Associate Lead Research Engineer',
-    company: 'a consumer electrical company',
+    company: 'Consumer electrical & IoT company',
     period: 'Jul 2025 – Present',
     note: 'Joined as Research Engineer, promoted to Associate Lead Research Engineer.',
     points: [
-      'Building the Smart Camera IP camera / NVR app from the ground up with Clean Architecture, BLoC and GetIt.',
+      'Building an IP camera / NVR app from the ground up with Clean Architecture, BLoC and GetIt.',
       'Integrated a native camera SDK on Android and iOS: live view, playback, recording download, two-way talk and PTZ.',
-      'Built a reusable Flutter plugin for Smart Camera Wi-Fi cameras and smart refrigerator controls (modes, temperature, fan speed).',
+      'Built a reusable Flutter plugin for Wi-Fi cameras and smart refrigerator controls (modes, temperature, fan speed).',
       'Own Azure DevOps CI/CD for flavored Android and iOS builds and store releases.',
     ],
   ),
   Job(
     role: 'Associate IT Consultant (IS2)',
-    company: 'ITC Infotech · Client: brand',
+    company: 'ITC Infotech',
     period: 'Dec 2023 – Jul 2025',
     points: [
-      'Led Flutter development of Smart Home App: IoT device onboarding and control across brand, brand, brand and Standard.',
+      'Led Flutter development of a multi-brand smart home app: IoT device onboarding and control.',
       'Rebuilt device discovery on mDNS: 85% lower latency and 98% configuration success.',
       'Built shopping features: loyalty rewards, AMC plans, and rating and review bottom sheets.',
       'Cut CPU load by 25%, added certificate pinning and obfuscation, and halved release time with CI/CD.',
@@ -78,10 +77,10 @@ const jobs = [
   ),
   Job(
     role: 'Software Engineer (Flutter)',
-    company: 'Techwave Consulting · Client: UGL',
+    company: 'Techwave Consulting',
     period: 'Oct 2022 – Dec 2023',
     points: [
-      'Built Integra, an asset monitoring app that gives field staff near real-time alarms and device health.',
+      'Built an asset monitoring app that gives field staff near real-time alarms and device health.',
     ],
   ),
   Job(
@@ -89,7 +88,7 @@ const jobs = [
     company: 'Blueliner Software Services',
     period: 'Mar 2020 – Oct 2022',
     points: [
-      'Built Surfboard Central for cable modems and Wi-Fi 6 mesh routers, and Sensor for temperature and humidity monitoring.',
+      'Built a management app for cable modems and Wi-Fi 6 mesh routers, and a temperature and humidity monitoring app.',
     ],
   ),
 ];
@@ -111,45 +110,45 @@ class Project {
 
 const projects = [
   Project(
-    title: 'Smart Camera IP Camera & NVR',
-    kind: 'brand · Smart security',
+    title: 'IP Camera & NVR App',
+    kind: 'Smart security',
     description:
         'Flutter app for IP cameras and NVRs with live streaming, playback, recording search, two-way talk, PTZ and QR onboarding via deep links.',
     tags: ['Flutter', 'Native SDK', 'BLoC', 'Platform Channels'],
   ),
   Project(
-    title: 'Smart Camera Wi-Fi Camera',
-    kind: 'brand · Flutter plugin',
+    title: 'Wi-Fi Camera Plugin',
+    kind: 'Flutter plugin',
     description:
-        'Reusable Flutter plugin package for Wi-Fi camera setup, live view and controls, shared across brand apps.',
+        'Reusable Flutter plugin package for Wi-Fi camera setup, live view and controls, shared across apps.',
     tags: ['Plugin', 'Kotlin', 'Swift', 'Streaming'],
   ),
   Project(
     title: 'Smart Refrigerator',
-    kind: 'brand · Connected appliance',
+    kind: 'Connected appliance',
     description:
         'In-app controls for smart refrigerators: operating modes, temperature and fan speed.',
     tags: ['IoT', 'Flutter', 'Device control'],
   ),
   Project(
-    title: 'Smart Home App',
-    kind: 'ITC Infotech · Smart home & shopping',
+    title: 'Smart Home & Commerce App',
+    kind: 'IoT · E-commerce',
     description:
-        'One app to onboard and control brand-group devices, plus loyalty rewards, AMC plans and product reviews.',
+        'One app to onboard and control smart devices across several brands, plus loyalty rewards, AMC plans and product reviews.',
     tags: ['mDNS', 'Firebase', 'CI/CD', 'Security'],
   ),
   Project(
-    title: 'Integra',
-    kind: 'Techwave · Asset monitoring',
+    title: 'Asset Monitoring',
+    kind: 'Field operations',
     description:
         'Field-staff app for monitoring assets, alarms and faults in near real time on phones and tablets.',
     tags: ['Flutter', 'REST', 'Tablet'],
   ),
   Project(
-    title: 'toast_message_bar',
+    title: 'flutter_toast_message_bar',
     kind: 'Open source · pub.dev',
     description:
-        'Flutter package for styled toast messages with success, failure and exception states.',
+        'Flutter package for animated toast messages: success, info, error, action, loading and input bars.',
     tags: ['Dart', 'Package', 'UI'],
     link: 'https://github.com/dineshkumaratti/toast_message_bar',
   ),

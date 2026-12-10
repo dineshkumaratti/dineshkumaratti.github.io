@@ -2,7 +2,7 @@
 
 Personal portfolio built with **Flutter Web**. Live at **[dineshkumaratti.github.io](https://dineshkumaratti.github.io)**.
 
-Associate Lead Research Engineer at brand. Flutter engineer with 6+ years building IoT, smart camera and connected-home apps for Android and iOS.
+Associate Lead Research Engineer. Flutter engineer with 6+ years building IoT, smart camera and connected-home apps for Android and iOS.
 
 ## Structure
 
