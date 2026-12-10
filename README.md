@@ -1,8 +1,27 @@
-# Atti Dinesh Kumar · Portfolio
+<h1 align="center">Atti Dinesh Kumar · Portfolio</h1>
 
-Personal portfolio built with **Flutter Web**. Live at **[dineshkumaratti.github.io/dinesh_portfolio_flutter](https://dineshkumaratti.github.io/dinesh_portfolio_flutter/)**.
+<p align="center">
+  Personal portfolio built with <b>Flutter Web</b>, deployed to GitHub Pages on every push.
+</p>
 
-Associate Lead Research Engineer. Flutter engineer with 6+ years building IoT, smart camera and connected-home apps for Android and iOS.
+<p align="center">
+  <a href="https://dineshkumaratti.github.io/dinesh_portfolio_flutter/"><img src="https://img.shields.io/badge/Live%20site-open-38BDF8?style=for-the-badge" alt="Live site"></a>
+  <a href="https://github.com/dineshkumaratti/dinesh_portfolio_flutter/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/dineshkumaratti/dinesh_portfolio_flutter/deploy.yml?style=for-the-badge&label=deploy" alt="Deploy status"></a>
+  <img src="https://img.shields.io/badge/Flutter-3.38-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter 3.38">
+</p>
+
+<p align="center">
+  <img src="doc/desktop.png" width="72%" alt="Portfolio on desktop">
+  &nbsp;
+  <img src="doc/mobile.png" width="22%" alt="Portfolio on mobile">
+</p>
+
+## What's inside
+
+- Hero with photo, resume link and socials
+- Impact stats, experience timeline, project cards, skills and AI-tooling sections
+- Responsive layout from phone to desktop, dark theme, Poppins type
+- All content lives in one file: `lib/data/profile.dart`
 
 ## Structure
 
@@ -15,8 +34,6 @@ lib/
 └── theme.dart         # Colours, breakpoints, typography
 ```
 
-To update the content, edit `lib/data/profile.dart` only.
-
 ## Run and deploy
 
 ```bash
@@ -24,5 +41,5 @@ flutter pub get
 flutter run -d chrome
 ```
 
-Every push to `main` builds and deploys the site to GitHub Pages through
-`.github/workflows/deploy.yml`.
+Every push to `main` builds and deploys the site through
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
