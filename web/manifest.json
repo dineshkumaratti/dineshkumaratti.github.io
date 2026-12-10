@@ -1,12 +1,11 @@
 {
-    "name": "Dinesh Kumar Atti",
-    "short_name": "Dinesh Kumar Atti",
+    "name": "Atti Dinesh Kumar · Portfolio",
+    "short_name": "Dinesh Kumar",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#000000",
-    "theme_color": "#0175C2",
-    "description": "Live portfolio using flutter 2.0",
-    "orientation": "portrait-primary",
+    "background_color": "#0B1120",
+    "theme_color": "#0B1120",
+    "description": "Portfolio of Atti Dinesh Kumar, Flutter engineer for IoT and smart camera apps.",
     "prefer_related_applications": false,
     "icons": [
         {
