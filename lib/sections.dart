@@ -18,7 +18,7 @@ class HeroSection extends StatelessWidget {
     final intro = Column(
       crossAxisAlignment: mobile ? CrossAxisAlignment.center : CrossAxisAlignment.start,
       children: [
-        Tag('${Profile.role} · ${Profile.company}', strong: true),
+        const Tag(Profile.role, strong: true),
         const SizedBox(height: 20),
         Semantics(
           header: true,
