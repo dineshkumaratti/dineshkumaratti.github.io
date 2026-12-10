@@ -22,7 +22,9 @@ To update the content, edit `lib/data/profile.dart` only.
 ```bash
 flutter pub get
 flutter run -d chrome
-flutter build web --release
+flutter build web --release --pwa-strategy=none
 ```
 
-Deploy by copying `build/web/` into the `dineshkumaratti.github.io` repository and pushing.
+Deploy by copying `build/web/` into the `dineshkumaratti.github.io` repository, then copying
+`web/flutter_service_worker.js` over the empty one Flutter generates, and pushing. That file
+clears the cache left by the old site's service worker for returning visitors.
