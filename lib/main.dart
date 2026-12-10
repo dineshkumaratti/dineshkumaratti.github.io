@@ -1,75 +1,108 @@
 import 'package:flutter/material.dart';
-import 'package:dinesh_portfolio_flutter/provider/app_provider.dart';
-import 'package:dinesh_portfolio_flutter/provider/drawer_provider.dart';
-import 'package:dinesh_portfolio_flutter/provider/scroll_provider.dart';
-import 'package:dinesh_portfolio_flutter/sections/main/main_section.dart';
-import 'package:provider/provider.dart';
-import 'package:url_strategy/url_strategy.dart';
-import 'package:dinesh_portfolio_flutter/configs/core_theme.dart' as theme;
 
-void main() {
-  WidgetsFlutterBinding.ensureInitialized();
-  setPathUrlStrategy();
-  runApp(const MyApp());
-}
+import 'data/profile.dart';
+import 'sections.dart';
+import 'theme.dart';
+import 'widgets.dart';
 
-class MyApp extends StatefulWidget {
-  const MyApp({super.key});
+void main() => runApp(const PortfolioApp());
 
-  @override
-  MyAppState createState() => MyAppState();
-}
-
-class MyAppState extends State<MyApp> {
-  @override
-  Widget build(BuildContext context) {
-    return MultiProvider(
-      providers: [
-        ChangeNotifierProvider(create: (_) => AppProvider()),
-        ChangeNotifierProvider(create: (_) => DrawerProvider()),
-        ChangeNotifierProvider(create: (_) => ScrollProvider()),
-      ],
-      child: Consumer<AppProvider>(
-        builder: (context, value, _) => MaterialChild(
-          provider: value,
-        ),
-      ),
-    );
-  }
-}
-
-class MaterialChild extends StatefulWidget {
-  final AppProvider provider;
-  const MaterialChild({super.key, required this.provider});
-
-  @override
-  State<MaterialChild> createState() => _MaterialChildState();
-}
-
-class _MaterialChildState extends State<MaterialChild> {
-  void initAppTheme() {
-    final appProviders = AppProvider.state(context);
-    appProviders.init();
-  }
-
-  @override
-  void initState() {
-    initAppTheme();
-    super.initState();
-  }
+class PortfolioApp extends StatelessWidget {
+  const PortfolioApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      title: '${Profile.name} · ${Profile.role}',
       debugShowCheckedModeBanner: false,
-      title: 'Dinesh Kumar Atti',
-      theme: theme.themeLight,
-      darkTheme: theme.themeDark,
-      themeMode: widget.provider.themeMode,
-      initialRoute: "/",
-      routes: {
-        "/": (context) => const MainPage(),
-      },
+      theme: buildTheme(),
+      home: const PortfolioPage(),
+    );
+  }
+}
+
+class PortfolioPage extends StatefulWidget {
+  const PortfolioPage({super.key});
+
+  @override
+  State<PortfolioPage> createState() => _PortfolioPageState();
+}
+
+class _PortfolioPageState extends State<PortfolioPage> {
+  final _keys = {
+    'Experience': GlobalKey(),
+    'Projects': GlobalKey(),
+    'Skills': GlobalKey(),
+    'AI': GlobalKey(),
+    'Contact': GlobalKey(),
+  };
+
+  void _scrollTo(String name) {
+    final ctx = _keys[name]?.currentContext;
+    if (ctx != null) {
+      Scrollable.ensureVisible(ctx, duration: const Duration(milliseconds: 600), curve: Curves.easeInOutCubic);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final mobile = isMobile(context);
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: AppColors.background.withValues(alpha: 0.92),
+        surfaceTintColor: Colors.transparent,
+        titleSpacing: mobile ? 20 : 40,
+        title: Text(
+          'Dinesh Kumar',
+          style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700),
+        ),
+        actions: mobile
+            ? null
+            : [
+                for (final name in _keys.keys)
+                  TextButton(
+                    onPressed: () => _scrollTo(name),
+                    style: TextButton.styleFrom(foregroundColor: AppColors.muted),
+                    child: Text(name),
+                  ),
+                const SizedBox(width: 32),
+              ],
+      ),
+      endDrawer: mobile
+          ? Drawer(
+              backgroundColor: AppColors.surface,
+              child: SafeArea(
+                child: ListView(
+                  children: [
+                    for (final name in _keys.keys)
+                      Builder(
+                        builder: (ctx) => ListTile(
+                          title: Text(name),
+                          onTap: () {
+                            Navigator.of(ctx).pop();
+                            _scrollTo(name);
+                          },
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+            )
+          : null,
+      body: SingleChildScrollView(
+        child: Column(
+          children: [
+            HeroSection(onContact: () => _scrollTo('Contact')),
+            const StatsSection(),
+            ExperienceSection(key: _keys['Experience']),
+            ProjectsSection(key: _keys['Projects']),
+            SkillsSection(key: _keys['Skills']),
+            AiSection(key: _keys['AI']),
+            ContactSection(key: _keys['Contact']),
+            const Footer(),
+          ],
+        ),
+      ),
     );
   }
 }
