@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://dineshkumaratti.github.io/dinesh_portfolio_flutter/"><img src="https://img.shields.io/badge/Live%20site-open-38BDF8?style=for-the-badge" alt="Live site"></a>
-  <a href="https://github.com/dineshkumaratti/dinesh_portfolio_flutter/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/dineshkumaratti/dinesh_portfolio_flutter/deploy.yml?style=for-the-badge&label=deploy" alt="Deploy status"></a>
+  <a href="https://dineshkumaratti.github.io/"><img src="https://img.shields.io/badge/Live%20site-open-38BDF8?style=for-the-badge" alt="Live site"></a>
+  <a href="https://github.com/dineshkumaratti/dineshkumaratti.github.io/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/dineshkumaratti/dineshkumaratti.github.io/deploy.yml?style=for-the-badge&label=deploy" alt="Deploy status"></a>
   <img src="https://img.shields.io/badge/Flutter-3.38-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter 3.38">
 </p>
 
