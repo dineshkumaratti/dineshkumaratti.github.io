@@ -1,4 +1,4 @@
-<h1 align="center">Atti Dinesh Kumar · Portfolio</h1>
+<h1 align="center">Dinesh Kumar Atti · Portfolio</h1>
 
 <p align="center">
   Personal portfolio built with <b>Flutter Web</b>, deployed to GitHub Pages on every push.

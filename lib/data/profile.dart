@@ -1,7 +1,7 @@
 // All portfolio content lives here so the page can be updated without touching layout code.
 
 class Profile {
-  static const name = 'Atti Dinesh Kumar';
+  static const name = 'Dinesh Kumar Atti';
   static const role = 'Associate Lead Research Engineer';
   static const tagline =
       'Flutter engineer building IoT, smart camera and connected-home apps for Android and iOS.';

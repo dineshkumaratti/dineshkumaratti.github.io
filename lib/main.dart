@@ -53,7 +53,7 @@ class _PortfolioPageState extends State<PortfolioPage> {
         surfaceTintColor: Colors.transparent,
         titleSpacing: mobile ? 20 : 40,
         title: Text(
-          'Dinesh Kumar',
+          'Dinesh Kumar Atti',
           style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700),
         ),
         actions: mobile
