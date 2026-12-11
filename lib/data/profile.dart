@@ -8,7 +8,7 @@ class Profile {
   static const summary =
       'I have 6+ years of experience shipping production Flutter apps, from native SDK '
       'integration to CI/CD and store release. Today I lead IoT device apps and '
-      'smart appliance experiences at a consumer electrical and IoT company. I work with an '
+      'smart appliance experiences at Havells India. I work with an '
       'AI-driven development workflow every day, using coding agents and LLMs to ship faster '
       'without lowering quality.';
   static const location = 'Bengaluru, India';
@@ -54,13 +54,13 @@ class Job {
 const jobs = [
   Job(
     role: 'Associate Lead Research Engineer',
-    company: 'Consumer electrical & IoT company',
+    company: 'Havells India Limited',
     period: 'Jul 2025 – Present',
     note: 'Joined as Research Engineer, promoted to Associate Lead Research Engineer.',
     points: [
-      'Building an IoT app from the ground up with Clean Architecture, BLoC and GetIt.',
+      'Building the Smart IoT app from the ground up with Clean Architecture, BLoC and GetIt.',
       'Integrated a native device SDK on Android and iOS: live view, playback, recording download, two-way talk and PTZ.',
-      'Built a reusable Flutter plugin for Wi-Fi device and IoT apps controls (modes, temperature, fan speed).',
+      'Built a reusable Flutter plugin for IoT smart plugins and IoT apps controls (modes, temperature, fan speed).',
       'Own Azure DevOps CI/CD for flavored Android and iOS builds and store releases.',
     ],
   ),
@@ -68,8 +68,9 @@ const jobs = [
     role: 'Associate IT Consultant (IS2)',
     company: 'ITC Infotech',
     period: 'Dec 2023 – Jul 2025',
+    note: 'Client: Havells India Limited.',
     points: [
-      'Led Flutter development of a multi-brand smart home app: IoT device onboarding and control.',
+      'Led Flutter development of IoT smart-home app: IoT device onboarding and control across Havells, brand, brand and Standard.',
       'Rebuilt device discovery on mDNS: 85% lower latency and 98% configuration success.',
       'Built shopping features: loyalty rewards, AMC plans, and rating and review bottom sheets.',
       'Cut CPU load by 25%, added certificate pinning and obfuscation, and halved release time with CI/CD.',
@@ -110,35 +111,35 @@ class Project {
 
 const projects = [
   Project(
-    title: 'IoT device & device App',
-    kind: 'Smart security',
+    title: 'IoT smart app',
+    kind: 'Havells · Smart security',
     description:
         'Flutter app for IoT device and device with live streaming, playback, recording search, two-way talk, PTZ and QR onboarding via deep links.',
     tags: ['Flutter', 'Native SDK', 'BLoC', 'Platform Channels'],
   ),
   Project(
-    title: 'Wi-Fi device Plugin',
-    kind: 'Flutter plugin',
+    title: 'IoT smart plugin',
+    kind: 'Havells · Flutter plugin',
     description:
         'Reusable Flutter plugin package for Wi-Fi device setup, live view and controls, shared across apps.',
     tags: ['Plugin', 'Kotlin', 'Swift', 'Streaming'],
   ),
   Project(
     title: 'IoT apps',
-    kind: 'Connected appliance',
+    kind: 'Havells · Connected appliance',
     description:
         'In-app controls for IoT apps: operating modes, temperature and fan speed.',
     tags: ['IoT', 'Flutter', 'Device control'],
   ),
   Project(
-    title: 'Smart Home & Commerce App',
-    kind: 'IoT · E-commerce',
+    title: 'IoT smart-home app',
+    kind: 'Havells · Smart home & shopping',
     description:
-        'One app to onboard and control smart devices across several brands, plus loyalty rewards, AMC plans and product reviews.',
+        'Smart home and shopping app for Havells, brand, brand and Standard: device onboarding and control, loyalty rewards, AMC plans and product reviews.',
     tags: ['mDNS', 'Firebase', 'CI/CD', 'Security'],
   ),
   Project(
-    title: 'Asset Monitoring',
+    title: 'Integra Asset Monitoring',
     kind: 'Field operations',
     description:
         'Field-staff app for monitoring assets, alarms and faults in near real time on phones and tablets.',
