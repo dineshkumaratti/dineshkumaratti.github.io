@@ -7,8 +7,8 @@ class Profile {
       'Flutter engineer building IoT and connected-home apps for Android and iOS.';
   static const summary =
       'I have 6+ years of experience shipping production Flutter apps, from native SDK '
-      'integration to CI/CD and store release. Today I build '
-      'smart appliance experiences at Havells India. I work with an '
+      'integration to CI/CD and store release. Today I work on '
+      'various IoT-based apps at Havells India. I work with an '
       'AI-driven development workflow every day, using coding agents and LLMs to ship faster '
       'without lowering quality.';
   static const location = 'Bengaluru, India';
@@ -58,8 +58,8 @@ const jobs = [
     period: 'Jul 2025 – Present',
     note: 'Joined as Research Engineer, promoted to Associate Lead Research Engineer.',
     points: [
-      'Building connected-appliance apps with Clean Architecture, BLoC and GetIt.',
-      'Built IoT apps controls (modes, temperature, fan speed) and integrated native SDKs on Android and iOS.',
+      'Worked with various IoT-based apps using Clean Architecture, BLoC and GetIt.',
+      'Integrated native SDKs on Android and iOS for device setup and control.',
       'Own Azure DevOps CI/CD for flavored Android and iOS builds and store releases.',
     ],
   ),
@@ -69,7 +69,7 @@ const jobs = [
     period: 'Dec 2023 – Jul 2025',
     note: 'Client: Havells India Limited.',
     points: [
-      'Led Flutter development of IoT smart-home app: IoT device onboarding and control across Havells, brand, brand and Standard.',
+      'Led Flutter development of an IoT smart-home app: device onboarding and control across multiple brands.',
       'Rebuilt device discovery on mDNS: 85% lower latency and 98% configuration success.',
       'Built shopping features: loyalty rewards, AMC plans, and rating and review bottom sheets.',
       'Cut CPU load by 25%, added certificate pinning and obfuscation, and halved release time with CI/CD.',
@@ -110,18 +110,11 @@ class Project {
 
 const projects = [
   Project(
-    title: 'IoT apps',
-    kind: 'Havells · Connected appliance',
+    title: 'IoT-Based Apps',
+    kind: 'Havells · Connected devices',
     description:
-        'In-app controls for IoT apps: operating modes, temperature and fan speed.',
-    tags: ['IoT', 'Flutter', 'Device control'],
-  ),
-  Project(
-    title: 'IoT smart-home app',
-    kind: 'Havells · Smart home & shopping',
-    description:
-        'Smart home and shopping app for Havells, brand, brand and Standard: device onboarding and control, loyalty rewards, AMC plans and product reviews.',
-    tags: ['mDNS', 'Firebase', 'CI/CD', 'Security'],
+        'Worked with various IoT-based apps: device onboarding, discovery and control on Android and iOS.',
+    tags: ['IoT', 'Flutter', 'mDNS', 'Native SDK'],
   ),
   Project(
     title: 'Integra Asset Monitoring',
