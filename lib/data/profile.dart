@@ -4,10 +4,10 @@ class Profile {
   static const name = 'Dinesh Kumar Atti';
   static const role = 'Associate Lead Research Engineer';
   static const tagline =
-      'Flutter engineer building IoT, smart devices and connected-home apps for Android and iOS.';
+      'Flutter engineer building IoT and connected-home apps for Android and iOS.';
   static const summary =
       'I have 6+ years of experience shipping production Flutter apps, from native SDK '
-      'integration to CI/CD and store release. Today I lead IoT device apps and '
+      'integration to CI/CD and store release. Today I build '
       'smart appliance experiences at Havells India. I work with an '
       'AI-driven development workflow every day, using coding agents and LLMs to ship faster '
       'without lowering quality.';
@@ -58,9 +58,8 @@ const jobs = [
     period: 'Jul 2025 – Present',
     note: 'Joined as Research Engineer, promoted to Associate Lead Research Engineer.',
     points: [
-      'Building the Smart IoT app from the ground up with Clean Architecture, BLoC and GetIt.',
-      'Integrated a native device SDK on Android and iOS: live view, playback, recording download, two-way talk and PTZ.',
-      'Built a reusable Flutter plugin for IoT smart plugins and IoT apps controls (modes, temperature, fan speed).',
+      'Building connected-appliance apps with Clean Architecture, BLoC and GetIt.',
+      'Built IoT apps controls (modes, temperature, fan speed) and integrated native SDKs on Android and iOS.',
       'Own Azure DevOps CI/CD for flavored Android and iOS builds and store releases.',
     ],
   ),
@@ -110,20 +109,6 @@ class Project {
 }
 
 const projects = [
-  Project(
-    title: 'IoT smart app',
-    kind: 'Havells · Smart security',
-    description:
-        'Flutter app for IoT device and device with live streaming, playback, recording search, two-way talk, PTZ and QR onboarding via deep links.',
-    tags: ['Flutter', 'Native SDK', 'BLoC', 'Platform Channels'],
-  ),
-  Project(
-    title: 'IoT smart plugin',
-    kind: 'Havells · Flutter plugin',
-    description:
-        'Reusable Flutter plugin package for Wi-Fi device setup, live view and controls, shared across apps.',
-    tags: ['Plugin', 'Kotlin', 'Swift', 'Streaming'],
-  ),
   Project(
     title: 'IoT apps',
     kind: 'Havells · Connected appliance',
